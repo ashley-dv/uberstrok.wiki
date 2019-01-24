@@ -8,8 +8,6 @@ UberStrike's Unity build version is 4.6.5f1.
 
 Download UberStrike using steam://install/291210. Copy and paste it into your browser's address bar and open it with Steam.
 
-Download 'Unity-debugging-4.x.zip' from the dnSpy releases [here](https://github.com/0xd4d/dnSpy/releases).
-
 Download Unity 4.6.5f1 from the Unity archive [here](https://unity3d.com/get-unity/download/archive). You don't need a license. Install it and remember the install directory.
 
 # **Installation:**
