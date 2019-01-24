@@ -2,7 +2,7 @@ The UberStrike client can be very hard to debug at times, as there is generally 
 
 # **Prerequisites:**
 
-You will need a clean install of UberStrike, Unity Debugging DLLs, and Unity 4.6.5f1.
+You will need a clean install of UberStrike and Unity 4.6.5f1.
 
 UberStrike's Unity build version is 4.6.5f1. 
 
