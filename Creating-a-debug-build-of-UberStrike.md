@@ -1,4 +1,4 @@
-The UberStrike client can be very hard to debug at times, as there is generally no way to log what goes on. Although it should be possible to attach a Unity debugger through dnSpy, I have not had success with this, so I instead created a debug build of UberStrike which contains a log.
+The UberStrike client can be very hard to debug at times, as there is generally no way to log what goes on. Although it should be possible to attach a Unity debugger through dnSpy, some do not have success with this, and may create a debug build through the following method.
 
 # **Prerequisites:**
 
